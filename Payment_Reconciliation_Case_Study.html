@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>UAE FinTech Payment Reconciliation Case Study</title>
+<style>
+  @page { size: A4; margin: 18mm; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: #1e293b; line-height: 1.5; margin: 0; padding: 0; font-size: 13px; }
+  .page { page-break-after: always; padding: 10px 0; }
+  .page:last-child { page-break-after: auto; }
+  .header { border-bottom: 3px solid #0f172a; padding-bottom: 12px; margin-bottom: 18px; }
+  .tag { display: inline-block; background: #e0f2fe; color: #0369a1; font-weight: 700; font-size: 11px; padding: 3px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+  h1 { font-size: 21px; color: #0f172a; margin: 8px 0 4px 0; }
+  .meta { color: #475569; font-size: 12px; }
+  h2 { font-size: 15px; color: #0f172a; border-left: 4px solid #0284c7; padding-left: 10px; margin: 18px 0 8px 0; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 14px 0; }
+  .kpi { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 10px; }
+  .kpi-label { font-size: 11px; color: #64748b; text-transform: uppercase; }
+  .kpi-val { font-size: 16px; font-weight: 700; color: #0f172a; margin-top: 3px; }
+  .kpi-val.alert { color: #b91c1c; }
+  pre.arch { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 6px; font-size: 11.5px; line-height: 1.4; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 12px; }
+  th { background: #0f172a; color: #ffffff; text-align: left; padding: 8px; }
+  td { border: 1px solid #cbd5e1; padding: 7px 8px; vertical-align: top; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  .badge-crit { background: #fee2e2; color: #991b1b; padding: 2px 6px; border-radius: 4px; font-weight: 700; font-size: 10.5px; }
+  .badge-high { background: #ffedd5; color: #9a3412; padding: 2px 6px; border-radius: 4px; font-weight: 700; font-size: 10.5px; }
+  .badge-med { background: #fef3c7; color: #92400e; padding: 2px 6px; border-radius: 4px; font-weight: 700; font-size: 10.5px; }
+  .badge-low { background: #e0f2fe; color: #075985; padding: 2px 6px; border-radius: 4px; font-weight: 700; font-size: 10.5px; }
+  .formula { background: #f1f5f9; border-left: 3px solid #475569; padding: 8px 12px; font-family: monospace; font-size: 12px; margin: 8px 0; }
+  ul, ol { margin: 6px 0 12px 20px; padding: 0; }
+  li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="header">
+    <span class="tag">FinTech Business Analysis &amp; Payment Operations Case Study</span>
+    <h1>Automated Multi-Gateway Payment Reconciliation &amp; Exception Engine</h1>
+    <div class="meta"><strong>Author:</strong> Mirza Muhammed | BSc (Hons) Computer Science &nbsp;|&nbsp; <strong>Stack:</strong> Python, Pandas, SQL Logic, UAE VAT Compliance</div>
+  </div>
+
+  <h2>1.1 Business Context &amp; Problem Statement</h2>
+  <p>Mid-market UAE e-commerce merchants routinely accept payments across card acquirers (<strong>Checkout.com</strong>, <strong>Network International</strong>) and Buy Now, Pay Later providers (<strong>Tabby</strong>, <strong>Tamara</strong>), settling net payouts into a corporate bank account (<strong>Emirates NBD</strong>). Relying on manual Excel matching across daily CSV exports creates four operational bottlenecks:</p>
+  <ul>
+    <li><strong>High Manual Effort:</strong> Finance operations staff spend 3–4 hours daily matching transaction references and settlement batch totals.</li>
+    <li><strong>False Alarms from T+2 Clearing Cutoffs:</strong> Transactions captured near daily cutoffs appear settled in gateway portals before posting to bank statements.</li>
+    <li><strong>Silent Margin Erosion:</strong> Acquirers occasionally apply international BIN rates (3.40%) instead of contracted domestic rates (2.65% + AED 1.00 + 5% UAE VAT).</li>
+    <li><strong>Delayed Exception Resolution:</strong> Unsynced refunds and missing bank payout batches remain undetected until month-end close.</li>
+  </ul>
+
+  <h2>1.2 Executive Simulation Results (5-Day UAE Audit)</h2>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="kpi-label">Orders Audited</div><div class="kpi-val">503</div></div>
+    <div class="kpi"><div class="kpi-label">Gross Volume</div><div class="kpi-val">AED 379,665.40</div></div>
+    <div class="kpi"><div class="kpi-label">Auto-Cleared</div><div class="kpi-val">360 (71.6%)</div></div>
+    <div class="kpi"><div class="kpi-label">Leakage Caught</div><div class="kpi-val alert">AED 16,352.31</div></div>
+  </div>
+
+  <h2>1.3 End-to-End 3-Way Reconciliation Architecture</h2>
+  <pre class="arch">[Merchant OMS CSV] ──┐
+                     ├──► (1) Key Normalization &amp; Webhook Deduplication
+[Gateway Payout CSV] ┼──► (2) MDR + 5% UAE VAT Contract Rate Audit
+                     ├──► (3) Batch-to-Bank Statement Lookup (T+2 SLA Check)
+[ENBD Bank Feed CSV] ┘         │
+                               ├──► [Auto-Cleared Ledger: 360 txns]
+                               ├──► [T+2 Pending Queue: 99 txns (AED 69,277.00)]
+                               └──► [Priority Exception Queue: 44 txns -&gt; AED 16,352.31]</pre>
+</div>
+
+<div class="page">
+  <h2>2.1 Functional Matching Rules &amp; UAE VAT Validation Logic</h2>
+  <ol>
+    <li><strong>Idempotency &amp; Order Deduplication:</strong> Normalize order suffixes (<code>-DUP</code>) and enforce 1:1 cardinality between <code>merchant_orders.order_id</code> and <code>gateway_settlements.gateway_txn_id</code>. Multiple OMS records mapped to one gateway capture trigger <code>ERR_DUPLICATE_WEBHOOK</code>.</li>
+    <li><strong>Lifecycle State Parity:</strong> Where <code>gateway.gw_status == 'REFUNDED'</code>, <code>oms.order_status</code> must equal <code>'REFUNDED'</code>. Records remaining <code>'PAID'</code> in OMS route to <code>ERR_UNSYNCED_REFUND</code> to prevent fulfillment loss.</li>
+    <li><strong>Contracted Rate-Card &amp; 5% UAE VAT Audit:</strong> Every captured transaction is validated against the merchant's agreed fee schedule within an <code>AED 0.02</code> fil rounding tolerance:
+      <div class="formula">Expected_Fee = (Gross_AED * 0.0265) + 1.00<br>Expected_VAT = Expected_Fee * 0.05<br>Variance = (Actual_Fee + Actual_VAT) - (Expected_Fee + Expected_VAT)</div>
+    </li>
+    <li><strong>Bank Settlement Cutoff Logic (T+2 SLA):</strong> Gateway batches absent from <code>bank_statement.batch_reference</code> are evaluated by capture date: batches on the latest capture date classify as <code>WARN_PENDING_T2_CLEARING</code>, while older missing batches escalate as <code>ERR_MISSING_BANK_SETTLEMENT</code>.</li>
+  </ol>
+
+  <h2>2.2 Exception Taxonomy &amp; Operational SLA Matrix</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Exception Code</th>
+        <th>Severity</th>
+        <th>Count</th>
+        <th>Impact (AED)</th>
+        <th>Technical Root Cause</th>
+        <th>Owner &amp; SLA</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>ERR_MISSING_BANK_SETTLEMENT</code></td>
+        <td><span class="badge-crit">CRITICAL</span></td>
+        <td>23</td>
+        <td>12,978.78</td>
+        <td>Gateway batch settled, wire missing in ENBD feed past T+2</td>
+        <td>Treasury Ops (24h)</td>
+      </tr>
+      <tr>
+        <td><code>ERR_UNSYNCED_REFUND</code></td>
+        <td><span class="badge-high">HIGH</span></td>
+        <td>6</td>
+        <td>3,300.93</td>
+        <td>Gateway refund webhook failed before updating OMS</td>
+        <td>Finance / Eng (24h)</td>
+      </tr>
+      <tr>
+        <td><code>ERR_DUPLICATE_WEBHOOK</code></td>
+        <td><span class="badge-high">HIGH</span></td>
+        <td>3</td>
+        <td>1,028.83</td>
+        <td>Retry storm created duplicate OMS order for 1 capture</td>
+        <td>Checkout Eng (48h)</td>
+      </tr>
+      <tr>
+        <td><code>ERR_MDR_FEE_OVERCHARGE</code></td>
+        <td><span class="badge-med">MEDIUM</span></td>
+        <td>12</td>
+        <td>72.60</td>
+        <td>Acquirer billed 3.40% international rate vs 2.65% agreed</td>
+        <td>Payment Ops (5d)</td>
+      </tr>
+      <tr>
+        <td><code>WARN_PENDING_T2_CLEARING</code></td>
+        <td><span class="badge-low">LOW</span></td>
+        <td>99</td>
+        <td>69,277.00</td>
+        <td>Valid UAE interbank clearing lag on latest capture date</td>
+        <td>Auto Re-Check (Next Day)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="page">
+  <h2>3.1 Audit Findings &amp; Financial Impact</h2>
+  <p>Across 503 audited order records (<strong>AED 379,665.40</strong> gross value), automated 3-way matching eliminated manual review on <strong>91.3% of all records</strong> (360 auto-cleared + 99 deferred under T+2 clearing logic). Within the 44 flagged operational exceptions:</p>
+  <ul>
+    <li><strong>79.4% of recoverable leakage (AED 12,978.78)</strong> originated from a single missing settlement batch (<code>BATCH-20261207-TAM</code>) absent from the ENBD statement, proving the necessity of automated batch-to-bank SLA alerts.</li>
+    <li><strong>20.2% of leakage (AED 3,300.93)</strong> stemmed from 6 refunded gateway transactions still marked <code>PAID</code> in the OMS, exposing the merchant to inventory dispatch on refunded orders.</li>
+    <li><strong>12 transactions</strong> showed systematic 75 bps MDR overcharges plus compounded 5% UAE VAT (<strong>AED 72.60</strong> over 5 days, projecting to <strong>~AED 5,300/year</strong> in silent fee leakage if unmonitored).</li>
+  </ul>
+
+  <h2>3.2 Product &amp; Engineering Recommendations</h2>
+  <ol>
+    <li><strong>Enforce Webhook Idempotency Keys:</strong> Require OMS order-ingestion endpoints to deduplicate incoming payment webhooks using a database unique constraint on <code>gateway_txn_id</code>, eliminating <code>ERR_DUPLICATE_WEBHOOK</code>.</li>
+    <li><strong>Automated Daily Settlement SLA Alerts:</strong> Schedule a 10:00 AM GST reconciliation job to alert Treasury whenever any gateway batch older than T+2 business days lacks a corresponding <code>bank_ref</code> in the corporate bank feed.</li>
+    <li><strong>Pre-Close Acquirer Fee &amp; VAT Assertions:</strong> Run automated rate-card checks on gateway settlement files prior to ERP/Odoo ledger posting so fee discrepancies are disputed within the monthly billing cycle.</li>
+  </ol>
+</div>
+
+</body>
+</html>

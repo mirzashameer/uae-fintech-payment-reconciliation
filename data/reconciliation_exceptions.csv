@@ -1,0 +1,144 @@
+order_id,gateway_txn_id,exception_code,severity,variance_aed,owner,notes
+ORD-2026-10007,GW-900007,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,366.54,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10014,GW-900014,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,788.65,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10015,GW-900015,ERR_MDR_FEE_OVERCHARGE,MEDIUM,6.57,Payment Ops / Gateway Account Mgr,Charged AED 30.83 vs expected AED 24.26 (incl. 5% VAT)
+ORD-2026-10016,GW-900016,ERR_MDR_FEE_OVERCHARGE,MEDIUM,6.85,Payment Ops / Gateway Account Mgr,Charged AED 32.07 vs expected AED 25.22 (incl. 5% VAT)
+ORD-2026-10017,GW-900017,ERR_MDR_FEE_OVERCHARGE,MEDIUM,1.08,Payment Ops / Gateway Account Mgr,Charged AED 5.97 vs expected AED 4.89 (incl. 5% VAT)
+ORD-2026-10018,GW-900018,ERR_MDR_FEE_OVERCHARGE,MEDIUM,11.26,Payment Ops / Gateway Account Mgr,Charged AED 52.09 vs expected AED 40.83 (incl. 5% VAT)
+ORD-2026-10019,GW-900019,ERR_MDR_FEE_OVERCHARGE,MEDIUM,4.71,Payment Ops / Gateway Account Mgr,Charged AED 22.39 vs expected AED 17.68 (incl. 5% VAT)
+ORD-2026-10020,GW-900020,ERR_MDR_FEE_OVERCHARGE,MEDIUM,2.35,Payment Ops / Gateway Account Mgr,Charged AED 11.71 vs expected AED 9.36 (incl. 5% VAT)
+ORD-2026-10021,GW-900021,ERR_MDR_FEE_OVERCHARGE,MEDIUM,7.84,Payment Ops / Gateway Account Mgr,Charged AED 36.62 vs expected AED 28.78 (incl. 5% VAT)
+ORD-2026-10022,GW-900022,ERR_MDR_FEE_OVERCHARGE,MEDIUM,7.19,Payment Ops / Gateway Account Mgr,Charged AED 33.63 vs expected AED 26.44 (incl. 5% VAT)
+ORD-2026-10023,GW-900023,ERR_MDR_FEE_OVERCHARGE,MEDIUM,2.36,Payment Ops / Gateway Account Mgr,Charged AED 11.75 vs expected AED 9.39 (incl. 5% VAT)
+ORD-2026-10024,GW-900024,ERR_MDR_FEE_OVERCHARGE,MEDIUM,11.31,Payment Ops / Gateway Account Mgr,Charged AED 52.3 vs expected AED 40.99 (incl. 5% VAT)
+ORD-2026-10025,GW-900025,ERR_MDR_FEE_OVERCHARGE,MEDIUM,8.01,Payment Ops / Gateway Account Mgr,Charged AED 37.34 vs expected AED 29.33 (incl. 5% VAT)
+ORD-2026-10026,GW-900026,ERR_MDR_FEE_OVERCHARGE,MEDIUM,3.07,Payment Ops / Gateway Account Mgr,Charged AED 14.97 vs expected AED 11.9 (incl. 5% VAT)
+ORD-2026-10030,GW-900030,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,1254.46,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10031,GW-900031,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,262.85,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10034,GW-900034,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,555.76,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10035,GW-900035,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,193.38,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10037,GW-900037,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,869.1,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10038,GW-900038,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,868.41,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10042,GW-900042,ERR_UNSYNCED_REFUND,HIGH,478.56,Finance Ops / OMS Sync,"Gateway refunded customer, but OMS status remains PAID"
+ORD-2026-10043,GW-900043,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,76.19,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10055-DUP,GW-900055,ERR_DUPLICATE_WEBHOOK,HIGH,439.45,Engineering / Checkout API,Duplicate OMS order mapped to single captured gateway transaction
+ORD-2026-10056,GW-900056,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,1360.96,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10059,GW-900059,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,233.61,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10067,GW-900067,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,396.69,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10068,GW-900068,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,326.38,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10069,GW-900069,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,545.46,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10070,GW-900070,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,1226.6,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10074,GW-900074,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,259.24,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10076,GW-900076,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,1151.98,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10080,GW-900080,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,357.58,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10082,GW-900082,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,426.37,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10083,GW-900083,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,453.17,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10084,GW-900084,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,278.79,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10088,GW-900088,ERR_UNSYNCED_REFUND,HIGH,153.21,Finance Ops / OMS Sync,"Gateway refunded customer, but OMS status remains PAID"
+ORD-2026-10091,GW-900091,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,232.11,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10097,GW-900097,ERR_MISSING_BANK_SETTLEMENT,CRITICAL,494.5,Treasury / Bank Reconciliation,Batch BATCH-20261207-TAM settled by gateway past T+2 SLA but missing in ENBD feed
+ORD-2026-10134,GW-900134,ERR_UNSYNCED_REFUND,HIGH,957.04,Finance Ops / OMS Sync,"Gateway refunded customer, but OMS status remains PAID"
+ORD-2026-10178-DUP,GW-900178,ERR_DUPLICATE_WEBHOOK,HIGH,163.31,Engineering / Checkout API,Duplicate OMS order mapped to single captured gateway transaction
+ORD-2026-10219,GW-900219,ERR_UNSYNCED_REFUND,HIGH,921.88,Finance Ops / OMS Sync,"Gateway refunded customer, but OMS status remains PAID"
+ORD-2026-10305,GW-900305,ERR_UNSYNCED_REFUND,HIGH,337.09,Finance Ops / OMS Sync,"Gateway refunded customer, but OMS status remains PAID"
+ORD-2026-10340-DUP,GW-900340,ERR_DUPLICATE_WEBHOOK,HIGH,426.07,Engineering / Checkout API,Duplicate OMS order mapped to single captured gateway transaction
+ORD-2026-10401,GW-900401,WARN_PENDING_T2_CLEARING,LOW,426.59,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10402,GW-900402,WARN_PENDING_T2_CLEARING,LOW,775.1,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10403,GW-900403,WARN_PENDING_T2_CLEARING,LOW,708.48,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10404,GW-900404,WARN_PENDING_T2_CLEARING,LOW,757.93,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10405,GW-900405,WARN_PENDING_T2_CLEARING,LOW,745.36,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10406,GW-900406,WARN_PENDING_T2_CLEARING,LOW,1044.0,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10407,GW-900407,WARN_PENDING_T2_CLEARING,LOW,684.15,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10408,GW-900408,WARN_PENDING_T2_CLEARING,LOW,1406.72,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10409,GW-900409,WARN_PENDING_T2_CLEARING,LOW,988.99,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10410,GW-900410,WARN_PENDING_T2_CLEARING,LOW,170.1,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10411,GW-900411,WARN_PENDING_T2_CLEARING,LOW,885.0,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10412,GW-900412,ERR_UNSYNCED_REFUND,HIGH,453.15,Finance Ops / OMS Sync,"Gateway refunded customer, but OMS status remains PAID"
+ORD-2026-10413,GW-900413,WARN_PENDING_T2_CLEARING,LOW,581.03,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10414,GW-900414,WARN_PENDING_T2_CLEARING,LOW,678.36,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10415,GW-900415,WARN_PENDING_T2_CLEARING,LOW,204.44,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10416,GW-900416,WARN_PENDING_T2_CLEARING,LOW,1211.83,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10417,GW-900417,WARN_PENDING_T2_CLEARING,LOW,646.76,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10418,GW-900418,WARN_PENDING_T2_CLEARING,LOW,524.92,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10419,GW-900419,WARN_PENDING_T2_CLEARING,LOW,627.93,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10420,GW-900420,WARN_PENDING_T2_CLEARING,LOW,642.33,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10421,GW-900421,WARN_PENDING_T2_CLEARING,LOW,572.2,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10422,GW-900422,WARN_PENDING_T2_CLEARING,LOW,161.61,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10423,GW-900423,WARN_PENDING_T2_CLEARING,LOW,649.17,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10424,GW-900424,WARN_PENDING_T2_CLEARING,LOW,1156.98,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10425,GW-900425,WARN_PENDING_T2_CLEARING,LOW,855.81,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10426,GW-900426,WARN_PENDING_T2_CLEARING,LOW,967.5,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10427,GW-900427,WARN_PENDING_T2_CLEARING,LOW,1239.65,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10428,GW-900428,WARN_PENDING_T2_CLEARING,LOW,1232.28,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10429,GW-900429,WARN_PENDING_T2_CLEARING,LOW,1366.37,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10430,GW-900430,WARN_PENDING_T2_CLEARING,LOW,541.92,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10431,GW-900431,WARN_PENDING_T2_CLEARING,LOW,278.69,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10432,GW-900432,WARN_PENDING_T2_CLEARING,LOW,1204.45,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10433,GW-900433,WARN_PENDING_T2_CLEARING,LOW,225.44,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10434,GW-900434,WARN_PENDING_T2_CLEARING,LOW,1150.91,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10435,GW-900435,WARN_PENDING_T2_CLEARING,LOW,885.93,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10436,GW-900436,WARN_PENDING_T2_CLEARING,LOW,110.57,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10437,GW-900437,WARN_PENDING_T2_CLEARING,LOW,1303.71,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10438,GW-900438,WARN_PENDING_T2_CLEARING,LOW,314.35,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10439,GW-900439,WARN_PENDING_T2_CLEARING,LOW,164.88,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10440,GW-900440,WARN_PENDING_T2_CLEARING,LOW,194.52,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10441,GW-900441,WARN_PENDING_T2_CLEARING,LOW,574.74,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10442,GW-900442,WARN_PENDING_T2_CLEARING,LOW,282.28,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10443,GW-900443,WARN_PENDING_T2_CLEARING,LOW,1110.3,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10444,GW-900444,WARN_PENDING_T2_CLEARING,LOW,1252.67,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10445,GW-900445,WARN_PENDING_T2_CLEARING,LOW,1080.35,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10446,GW-900446,WARN_PENDING_T2_CLEARING,LOW,435.59,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10447,GW-900447,WARN_PENDING_T2_CLEARING,LOW,721.07,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10448,GW-900448,WARN_PENDING_T2_CLEARING,LOW,437.01,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10449,GW-900449,WARN_PENDING_T2_CLEARING,LOW,533.27,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10450,GW-900450,WARN_PENDING_T2_CLEARING,LOW,978.46,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10451,GW-900451,WARN_PENDING_T2_CLEARING,LOW,776.23,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10452,GW-900452,WARN_PENDING_T2_CLEARING,LOW,366.64,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10453,GW-900453,WARN_PENDING_T2_CLEARING,LOW,82.14,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10454,GW-900454,WARN_PENDING_T2_CLEARING,LOW,1097.61,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10455,GW-900455,WARN_PENDING_T2_CLEARING,LOW,458.78,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10456,GW-900456,WARN_PENDING_T2_CLEARING,LOW,736.73,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10457,GW-900457,WARN_PENDING_T2_CLEARING,LOW,244.56,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10458,GW-900458,WARN_PENDING_T2_CLEARING,LOW,740.58,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10459,GW-900459,WARN_PENDING_T2_CLEARING,LOW,168.21,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10460,GW-900460,WARN_PENDING_T2_CLEARING,LOW,654.98,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10461,GW-900461,WARN_PENDING_T2_CLEARING,LOW,1224.28,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10462,GW-900462,WARN_PENDING_T2_CLEARING,LOW,838.35,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10463,GW-900463,WARN_PENDING_T2_CLEARING,LOW,458.86,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10464,GW-900464,WARN_PENDING_T2_CLEARING,LOW,1363.42,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10465,GW-900465,WARN_PENDING_T2_CLEARING,LOW,1184.07,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10466,GW-900466,WARN_PENDING_T2_CLEARING,LOW,655.64,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10467,GW-900467,WARN_PENDING_T2_CLEARING,LOW,654.26,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10468,GW-900468,WARN_PENDING_T2_CLEARING,LOW,600.9,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10469,GW-900469,WARN_PENDING_T2_CLEARING,LOW,368.05,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10470,GW-900470,WARN_PENDING_T2_CLEARING,LOW,173.96,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10471,GW-900471,WARN_PENDING_T2_CLEARING,LOW,781.14,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10472,GW-900472,WARN_PENDING_T2_CLEARING,LOW,541.19,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10473,GW-900473,WARN_PENDING_T2_CLEARING,LOW,387.69,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10474,GW-900474,WARN_PENDING_T2_CLEARING,LOW,335.56,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10475,GW-900475,WARN_PENDING_T2_CLEARING,LOW,1088.08,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10476,GW-900476,WARN_PENDING_T2_CLEARING,LOW,308.67,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10477,GW-900477,WARN_PENDING_T2_CLEARING,LOW,692.06,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10478,GW-900478,WARN_PENDING_T2_CLEARING,LOW,982.36,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10479,GW-900479,WARN_PENDING_T2_CLEARING,LOW,1227.14,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10480,GW-900480,WARN_PENDING_T2_CLEARING,LOW,273.66,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10481,GW-900481,WARN_PENDING_T2_CLEARING,LOW,662.98,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10482,GW-900482,WARN_PENDING_T2_CLEARING,LOW,862.43,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10483,GW-900483,WARN_PENDING_T2_CLEARING,LOW,486.79,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10484,GW-900484,WARN_PENDING_T2_CLEARING,LOW,147.91,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10485,GW-900485,WARN_PENDING_T2_CLEARING,LOW,933.62,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10486,GW-900486,WARN_PENDING_T2_CLEARING,LOW,690.39,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10487,GW-900487,WARN_PENDING_T2_CLEARING,LOW,673.04,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10488,GW-900488,WARN_PENDING_T2_CLEARING,LOW,501.67,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10489,GW-900489,WARN_PENDING_T2_CLEARING,LOW,1352.1,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10490,GW-900490,WARN_PENDING_T2_CLEARING,LOW,1155.91,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10491,GW-900491,WARN_PENDING_T2_CLEARING,LOW,746.31,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10492,GW-900492,WARN_PENDING_T2_CLEARING,LOW,403.04,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10493,GW-900493,WARN_PENDING_T2_CLEARING,LOW,772.41,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10494,GW-900494,WARN_PENDING_T2_CLEARING,LOW,558.3,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10495,GW-900495,WARN_PENDING_T2_CLEARING,LOW,618.29,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10496,GW-900496,WARN_PENDING_T2_CLEARING,LOW,1126.85,Automated Next-Day Re-Check,Batch BATCH-20261211-CHE within T+2 bank clearing window
+ORD-2026-10497,GW-900497,WARN_PENDING_T2_CLEARING,LOW,159.97,Automated Next-Day Re-Check,Batch BATCH-20261211-TAB within T+2 bank clearing window
+ORD-2026-10498,GW-900498,WARN_PENDING_T2_CLEARING,LOW,451.69,Automated Next-Day Re-Check,Batch BATCH-20261211-TAM within T+2 bank clearing window
+ORD-2026-10499,GW-900499,WARN_PENDING_T2_CLEARING,LOW,517.48,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
+ORD-2026-10500,GW-900500,WARN_PENDING_T2_CLEARING,LOW,1297.32,Automated Next-Day Re-Check,Batch BATCH-20261211-NET within T+2 bank clearing window
